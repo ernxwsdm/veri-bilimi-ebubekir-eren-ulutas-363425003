@@ -1,0 +1,601 @@
+Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,Heart Rate,Daily Steps,Sleep Disorder,Systolic_BP,Diastolic_BP,BMI_Value,BMI_Category
+573,Male,36.0,Doctor,6.3,5.0,69.0,8.0,70.0,9034.0,Sleep Apnea,138.0,86.0,28.9,Overweight
+290,Male,30.0,Software Developer,8.6,7.2,39.0,7.0,71.0,4886.0,Sleep Apnea,127.0,83.0,25.3,Overweight
+77,Male,45.0,Nurse,7.3,7.3,74.0,6.0,68.0,8744.0,Sleep Apnea,124.0,80.0,21.0,Normal
+79,Female,43.0,Engineer,7.4,8.2,89.0,4.0,63.0,10320.0,Sleep Apnea,127.0,79.0,20.4,Normal
+183,Male,23.0,Doctor,5.6,6.3,94.0,6.0,67.0,11948.0,Insomnia,133.0,84.0,26.7,Overweight
+583,Male,51.0,Engineer,6.6,6.0,41.0,7.0,77.0,5475.0,Sleep Apnea,134.0,92.0,31.2,Obese
+11,Female,58.0,Software Developer,6.9,5.3,28.0,8.0,76.0,1664.0,Sleep Apnea,144.0,94.0,28.2,Overweight
+132,Female,38.0,Nurse,7.9,7.8,83.0,7.0,72.0,8975.0,Sleep Apnea,127.0,86.0,27.8,Overweight
+445,Female,52.0,Student,6.3,5.5,56.0,7.0,71.0,4806.0,Sleep Apnea,127.0,81.0,19.6,Normal
+87,Male,37.0,Accountant,6.2,4.8,21.0,8.0,71.0,2832.0,Sleep Apnea,128.0,82.0,24.4,Normal
+71,Female,63.0,Doctor,8.0,6.2,33.0,7.0,75.0,3472.0,Sleep Apnea,133.0,85.0,22.1,Normal
+575,Male,18.0,Manager,5.5,3.4,28.0,9.0,72.0,3184.0,Sleep Apnea,134.0,86.0,30.0,Obese
+495,Male,33.0,Student,5.1,5.0,93.0,8.0,73.0,9234.0,Sleep Apnea,138.0,92.0,26.2,Overweight
+211,Male,20.0,Engineer,6.4,5.5,63.0,8.0,64.0,7528.0,Sleep Apnea,126.0,83.0,22.6,Normal
+56,Male,43.0,Engineer,6.4,6.7,56.0,5.0,64.0,4844.0,Sleep Apnea,135.0,87.0,23.2,Normal
+404,Female,60.0,Doctor,8.6,7.6,41.0,5.0,72.0,6746.0,Insomnia,137.0,86.0,29.5,Overweight
+31,Male,53.0,Manager,7.5,7.0,75.0,6.0,65.0,7281.0,Sleep Apnea,136.0,84.0,21.5,Normal
+281,Male,22.0,Student,8.1,7.9,36.0,5.0,72.0,4479.0,Sleep Apnea,119.0,81.0,31.0,Obese
+110,Female,40.0,Manager,6.5,7.7,87.0,5.0,72.0,8648.0,Sleep Apnea,129.0,84.0,20.8,Normal
+595,Male,43.0,Teacher,7.0,5.0,62.0,9.0,69.0,8845.0,Sleep Apnea,141.0,91.0,24.6,Normal
+3,Female,53.0,Accountant,7.3,6.9,65.0,8.0,69.0,7025.0,Sleep Apnea,148.0,96.0,29.7,Overweight
+185,Male,40.0,Teacher,7.1,5.7,90.0,9.0,72.0,6746.0,Sleep Apnea,131.0,89.0,28.7,Overweight
+26,Female,29.0,Accountant,7.0,7.2,42.0,5.0,73.0,3425.0,Sleep Apnea,132.0,79.0,18.0,Underweight
+205,Male,53.0,Student,6.7,5.3,73.0,8.0,66.0,8557.0,Sleep Apnea,138.0,96.0,26.6,Overweight
+193,Female,52.0,Accountant,6.8,7.2,51.0,6.0,69.0,6800.0,Sleep Apnea,132.0,85.0,17.5,Underweight
+138,Male,34.0,Doctor,7.4,6.3,56.0,7.0,73.0,9707.0,Sleep Apnea,125.0,80.0,25.3,Overweight
+321,Male,59.0,Manager,7.7,7.5,59.0,7.0,71.0,6932.0,Sleep Apnea,131.0,81.0,30.7,Obese
+261,Female,64.0,Manager,6.7,6.6,25.0,6.0,70.0,3435.0,Sleep Apnea,139.0,89.0,17.5,Underweight
+562,Male,41.0,Teacher,7.8,8.7,85.0,3.0,66.0,9995.0,Sleep Apnea,133.0,89.0,33.7,Obese
+443,Male,37.0,Teacher,5.7,5.4,83.0,8.0,78.0,7360.0,Insomnia,129.0,83.0,21.0,Normal
+73,Male,48.0,Accountant,7.2,6.1,56.0,7.0,72.0,4963.0,Sleep Apnea,131.0,87.0,20.9,Normal
+333,Male,30.0,Accountant,5.5,4.8,29.0,7.0,73.0,4086.0,Sleep Apnea,133.0,87.0,34.9,Obese
+448,Female,46.0,Nurse,9.0,6.5,23.0,8.0,76.0,3006.0,Sleep Apnea,136.0,85.0,22.9,Normal
+526,Male,58.0,Manager,7.5,7.0,64.0,7.0,65.0,6544.0,Sleep Apnea,142.0,95.0,27.2,Overweight
+212,Female,60.0,Software Developer,8.6,7.6,48.0,4.0,72.0,5025.0,Sleep Apnea,137.0,87.0,25.8,Overweight
+577,Female,33.0,Doctor,6.8,6.5,94.0,6.0,69.0,11268.0,Sleep Apnea,123.0,82.0,26.0,Overweight
+598,Female,65.0,Student,7.0,4.8,25.0,7.0,68.0,3848.0,Sleep Apnea,150.5,100.0,33.3,Obese
+364,Female,28.0,Accountant,5.8,4.2,50.0,8.0,70.0,7607.0,Sleep Apnea,136.0,91.0,26.3,Overweight
+245,Female,18.0,Student,7.0,4.2,53.0,8.0,70.0,5037.0,Sleep Apnea,131.0,83.0,26.5,Overweight
+302,Female,20.0,Doctor,6.6,6.7,50.0,8.0,60.0,5590.0,Sleep Apnea,125.0,83.0,17.5,Underweight
+571,Female,48.0,Doctor,5.6,4.9,54.0,8.0,71.0,3864.0,Sleep Apnea,127.0,87.0,20.7,Normal
+469,Male,34.0,Software Developer,7.5,5.7,50.0,9.0,74.0,5053.0,Sleep Apnea,133.0,91.0,33.8,Obese
+30,Male,35.0,Doctor,6.1,6.6,87.0,5.0,64.0,8666.0,Sleep Apnea,133.0,84.0,30.0,Obese
+513,Female,27.0,Accountant,8.3,6.5,34.0,9.0,74.0,6746.0,Sleep Apnea,126.0,76.0,23.2,Normal
+529,Female,44.0,Teacher,7.7,6.2,22.0,7.0,75.0,2693.0,Sleep Apnea,145.0,94.0,25.1,Normal
+25,Female,47.0,Teacher,6.6,5.4,50.0,8.0,79.0,5909.0,Sleep Apnea,135.0,86.0,27.6,Overweight
+209,Male,36.0,Engineer,8.5,7.3,66.0,8.0,72.0,7634.0,Sleep Apnea,131.0,82.0,17.5,Underweight
+82,Male,24.0,Nurse,4.2,3.5,43.0,9.0,77.0,4946.0,Sleep Apnea,124.0,83.0,29.0,Overweight
+548,Female,54.0,Teacher,6.1,4.6,80.0,9.0,69.0,8798.0,Sleep Apnea,141.0,93.0,27.3,Overweight
+483,Male,63.0,Engineer,6.7,6.0,29.0,7.0,78.0,3396.0,Sleep Apnea,148.0,96.0,29.6,Overweight
+541,Female,60.0,Teacher,7.0,7.1,73.0,7.0,76.0,8172.0,Insomnia,139.0,93.0,32.8,Obese
+177,Female,38.0,Accountant,6.2,6.1,70.0,7.0,84.0,8216.0,Sleep Apnea,132.0,87.0,23.0,Normal
+543,Male,62.0,Teacher,6.5,6.2,32.0,8.0,76.0,4258.0,Sleep Apnea,134.0,87.0,23.9,Normal
+566,Male,23.0,Accountant,5.2,4.9,78.0,6.0,75.0,7938.0,Insomnia,131.0,84.0,26.8,Overweight
+515,Female,27.0,Nurse,6.7,6.3,48.0,5.0,70.0,6116.0,Sleep Apnea,137.0,88.0,33.5,Obese
+556,Female,46.0,Doctor,8.5,7.7,83.0,7.0,65.0,8435.0,Sleep Apnea,133.0,90.0,28.1,Overweight
+159,Female,24.0,Engineer,4.6,4.7,95.0,9.0,73.0,8604.0,Sleep Apnea,131.0,84.0,19.7,Normal
+260,Female,56.0,Software Developer,6.9,7.5,90.0,5.0,67.0,9253.0,Sleep Apnea,131.0,85.0,23.4,Normal
+239,Male,18.0,Doctor,5.5,4.3,37.0,8.0,79.0,4899.0,Sleep Apnea,130.0,84.0,27.0,Overweight
+146,Female,35.0,Accountant,5.2,6.3,87.0,6.0,69.0,8923.0,Insomnia,130.0,84.0,21.9,Normal
+420,Female,23.0,Accountant,7.0,6.9,66.0,5.0,68.0,7816.0,Sleep Apnea,123.0,81.0,20.7,Normal
+197,Male,64.0,Software Developer,6.3,5.4,46.0,7.0,74.0,5611.0,Sleep Apnea,150.5,97.0,27.8,Overweight
+78,Male,22.0,Manager,6.6,5.3,38.0,9.0,71.0,3935.0,Sleep Apnea,130.0,80.0,18.7,Normal
+64,Female,27.0,Manager,7.5,6.7,54.0,6.0,66.0,6314.0,Sleep Apnea,136.0,91.0,30.6,Obese
+166,Female,55.0,Engineer,7.5,6.3,34.0,5.0,74.0,5463.0,Sleep Apnea,132.0,85.0,28.1,Overweight
+542,Male,34.0,Nurse,7.6,5.6,46.0,9.0,73.0,6598.0,Sleep Apnea,133.0,85.0,25.8,Overweight
+111,Male,50.0,Software Developer,5.4,6.0,83.0,5.0,63.0,9117.0,Sleep Apnea,127.0,75.0,23.3,Normal
+572,Male,48.0,Teacher,8.2,7.0,72.0,9.0,76.0,6449.0,Sleep Apnea,132.0,82.0,28.5,Overweight
+361,Female,25.0,Doctor,7.6,6.4,58.0,7.0,72.0,6376.0,Sleep Apnea,133.0,94.0,31.4,Obese
+83,Male,64.0,Teacher,5.1,4.8,33.0,7.0,75.0,3922.0,Sleep Apnea,139.0,89.0,27.8,Overweight
+278,Female,53.0,Teacher,7.8,5.2,41.0,9.0,76.0,4222.0,Sleep Apnea,142.0,91.0,26.8,Overweight
+507,Female,29.0,Accountant,7.0,7.8,82.0,5.0,66.0,8380.0,Sleep Apnea,133.0,86.0,29.9,Overweight
+7,Male,33.0,Software Developer,4.9,4.2,49.0,8.0,73.0,5640.0,Sleep Apnea,129.0,84.0,17.5,Underweight
+119,Male,29.0,Teacher,5.5,4.7,73.0,7.0,68.0,8102.0,Insomnia,136.0,85.0,24.0,Normal
+156,Female,39.0,Teacher,7.7,8.0,91.0,4.0,67.0,9651.0,Sleep Apnea,132.0,92.0,23.8,Normal
+232,Female,29.0,Student,8.4,6.2,26.0,7.0,71.0,4784.0,Sleep Apnea,128.0,86.0,23.8,Normal
+189,Male,44.0,Accountant,7.2,6.5,42.0,6.0,71.0,3313.0,Sleep Apnea,125.0,81.0,17.5,Underweight
+287,Male,20.0,Student,7.8,7.7,65.0,5.0,68.0,5666.0,Sleep Apnea,119.0,80.0,25.8,Overweight
+105,Female,24.0,Software Developer,7.2,6.2,67.0,7.0,67.0,7579.0,Sleep Apnea,133.0,84.0,25.6,Overweight
+275,Male,51.0,Accountant,4.8,3.7,50.0,9.0,69.0,5423.0,Sleep Apnea,137.0,87.0,20.5,Normal
+102,Male,47.0,Teacher,7.0,7.0,68.0,6.0,70.0,7263.0,Sleep Apnea,135.0,90.0,21.4,Normal
+465,Male,54.0,Software Developer,8.0,6.9,80.0,6.0,72.0,11044.0,Sleep Apnea,131.0,84.0,23.9,Normal
+136,Male,50.0,Accountant,7.7,7.3,37.0,6.0,67.0,5212.0,Sleep Apnea,127.0,82.0,17.5,Underweight
+446,Female,25.0,Doctor,7.4,6.6,91.0,7.0,59.0,9274.0,Sleep Apnea,139.0,96.0,26.8,Overweight
+369,Male,62.0,Accountant,7.0,6.4,80.0,7.0,68.0,8383.0,Sleep Apnea,135.0,82.0,19.5,Normal
+74,Male,22.0,Nurse,8.0,6.2,55.0,7.0,69.0,7320.0,Sleep Apnea,133.0,86.0,30.2,Obese
+40,Female,63.0,Engineer,5.6,4.8,56.0,8.0,71.0,5740.0,Sleep Apnea,139.0,81.0,23.3,Normal
+464,Male,51.0,Software Developer,5.8,4.7,79.0,10.0,81.0,7207.0,Sleep Apnea,136.0,92.0,26.7,Overweight
+288,Female,27.0,Engineer,7.1,5.1,40.0,9.0,68.0,6157.0,Sleep Apnea,137.0,92.0,29.8,Overweight
+262,Male,62.0,Doctor,4.7,3.8,56.0,9.0,71.0,6027.0,Sleep Apnea,141.0,92.0,24.7,Normal
+178,Male,23.0,Manager,7.0,5.9,56.0,6.0,71.0,4141.0,Insomnia,129.0,90.0,24.1,Normal
+489,Female,49.0,Accountant,6.6,7.1,21.0,5.0,75.0,3414.0,Sleep Apnea,129.0,85.0,31.4,Obese
+479,Female,38.0,Accountant,7.4,7.2,90.0,7.0,67.0,10408.0,Sleep Apnea,136.0,88.0,28.7,Overweight
+61,Female,26.0,Doctor,6.7,5.6,28.0,8.0,75.0,4880.0,Sleep Apnea,125.0,83.0,22.5,Normal
+320,Female,48.0,Teacher,7.4,5.3,37.0,8.0,71.0,3378.0,Sleep Apnea,132.0,87.0,28.2,Overweight
+496,Male,21.0,Nurse,7.9,8.4,63.0,3.0,67.0,5863.0,Sleep Apnea,131.0,89.0,27.4,Overweight
+282,Male,58.0,Engineer,8.1,8.0,88.0,6.0,64.0,11036.0,Sleep Apnea,130.0,82.0,29.0,Overweight
+413,Male,29.0,Nurse,8.3,7.5,79.0,6.0,67.0,8287.0,Sleep Apnea,133.0,89.0,31.1,Obese
+12,Female,40.0,Manager,7.0,7.5,76.0,5.0,64.0,8874.0,Sleep Apnea,128.0,82.0,21.6,Normal
+41,Male,50.0,Software Developer,7.1,7.6,80.0,4.0,64.0,7317.0,Sleep Apnea,135.0,89.0,19.6,Normal
+84,Female,64.0,Manager,7.5,7.2,40.0,6.0,75.0,5692.0,Sleep Apnea,142.0,95.0,22.1,Normal
+91,Male,65.0,Student,7.0,6.7,85.0,5.0,62.0,9355.0,Sleep Apnea,142.0,94.0,25.1,Normal
+210,Female,65.0,Doctor,9.8,10.0,78.0,3.0,69.0,8544.0,Sleep Apnea,139.0,95.0,23.3,Normal
+311,Female,54.0,Doctor,7.4,6.4,56.0,6.0,67.0,4568.0,Sleep Apnea,132.0,85.0,25.4,Overweight
+339,Male,40.0,Nurse,6.2,6.4,94.0,7.0,73.0,6746.0,Insomnia,132.0,83.0,24.6,Normal
+80,Female,62.0,Manager,4.2,5.2,77.0,6.0,69.0,9252.0,Insomnia,133.0,86.0,25.0,Overweight
+292,Male,52.0,Teacher,5.4,4.4,30.0,8.0,71.0,4291.0,Sleep Apnea,126.0,78.0,24.1,Normal
+534,Male,54.0,Manager,6.6,6.9,68.0,6.0,68.0,6883.0,Sleep Apnea,138.0,91.0,27.8,Overweight
+291,Female,22.0,Doctor,4.3,4.0,40.0,9.0,76.0,4472.0,Sleep Apnea,129.0,87.0,25.1,Overweight
+182,Male,48.0,Doctor,7.5,7.9,81.0,5.0,71.0,8614.0,Sleep Apnea,144.0,92.0,31.0,Obese
+429,Male,45.0,Teacher,5.3,6.1,89.0,7.0,64.0,9190.0,Insomnia,140.0,91.0,27.6,Overweight
+248,Male,20.0,Accountant,7.1,7.2,85.0,7.0,72.0,8732.0,Sleep Apnea,133.0,86.0,19.3,Normal
+149,Female,33.0,Nurse,7.1,7.8,29.0,4.0,74.0,4679.0,Sleep Apnea,122.0,77.0,20.6,Normal
+552,Male,42.0,Accountant,7.0,5.7,31.0,7.0,75.0,6746.0,Sleep Apnea,135.0,84.0,28.4,Overweight
+164,Male,62.0,Student,7.2,4.9,32.0,8.0,71.0,5214.0,Sleep Apnea,141.0,96.0,31.5,Obese
+376,Male,28.0,Doctor,6.4,5.5,59.0,7.0,69.0,6037.0,Sleep Apnea,133.0,86.0,24.4,Normal
+269,Female,39.0,Manager,7.1,6.6,51.0,6.0,74.0,6049.0,Sleep Apnea,136.0,94.0,25.0,Overweight
+250,Male,47.0,Engineer,6.6,5.5,68.0,9.0,77.0,5988.0,Sleep Apnea,140.0,93.0,26.7,Overweight
+366,Female,46.0,Teacher,7.1,7.2,79.0,6.0,71.0,7652.0,Sleep Apnea,120.0,82.0,21.3,Normal
+453,Male,42.0,Engineer,6.2,5.3,59.0,7.0,75.0,7506.0,Sleep Apnea,134.0,87.0,30.2,Obese
+389,Female,29.0,Manager,7.9,7.3,49.0,5.0,66.0,5957.0,Sleep Apnea,136.0,87.0,30.9,Obese
+236,Female,55.0,Engineer,7.6,7.7,76.0,6.0,66.0,7930.0,Sleep Apnea,143.0,97.0,24.1,Normal
+10,Male,59.0,Accountant,6.8,5.9,67.0,8.0,72.0,7245.0,Sleep Apnea,138.0,94.0,24.2,Normal
+228,Female,61.0,Accountant,8.3,7.7,59.0,6.0,70.0,7227.0,Sleep Apnea,140.0,87.0,22.8,Normal
+591,Female,37.0,Software Developer,9.0,8.6,44.0,3.0,67.0,4463.0,Sleep Apnea,130.0,85.0,28.8,Overweight
+378,Female,45.0,Manager,7.1,5.5,34.0,10.0,84.0,3681.0,Sleep Apnea,138.0,92.0,23.2,Normal
+133,Male,62.0,Teacher,6.9,6.7,95.0,7.0,65.0,8251.0,Sleep Apnea,144.0,91.0,30.5,Obese
+356,Female,47.0,Student,7.9,6.3,38.0,7.0,65.0,4968.0,Insomnia,135.0,84.0,25.9,Overweight
+300,Male,47.0,Manager,9.0,8.5,84.0,5.0,65.0,8799.0,Sleep Apnea,136.0,89.0,24.0,Normal
+593,Male,26.0,Doctor,8.1,7.4,66.0,6.0,71.0,7572.0,Sleep Apnea,132.0,85.0,25.0,Overweight
+235,Male,59.0,Doctor,7.7,6.2,45.0,7.0,72.0,6409.0,Sleep Apnea,135.0,88.0,21.5,Normal
+85,Female,26.0,Teacher,7.5,5.5,56.0,8.0,79.0,6402.0,Sleep Apnea,130.0,84.0,25.3,Overweight
+196,Male,32.0,Software Developer,8.2,5.7,40.0,7.0,72.0,5323.0,Sleep Apnea,137.0,90.0,22.4,Normal
+473,Male,54.0,Doctor,6.1,5.6,53.0,7.0,72.0,6442.0,Insomnia,133.0,90.0,26.6,Overweight
+141,Female,57.0,Software Developer,7.8,7.7,78.0,7.0,71.0,9437.0,Sleep Apnea,133.0,87.0,30.4,Obese
+596,Female,48.0,Student,7.5,7.3,71.0,8.0,74.0,6802.0,Sleep Apnea,132.0,86.0,23.1,Normal
+370,Female,19.0,Accountant,7.6,6.7,38.0,6.0,72.0,4786.0,Sleep Apnea,123.0,75.0,22.9,Normal
+76,Male,52.0,Nurse,8.3,8.0,49.0,6.0,76.0,5918.0,Sleep Apnea,135.0,94.0,26.0,Overweight
+93,Female,62.0,Teacher,8.8,8.1,88.0,7.0,67.0,9015.0,Sleep Apnea,143.0,90.0,22.5,Normal
+358,Female,48.0,Manager,7.6,7.7,58.0,6.0,71.0,5148.0,Sleep Apnea,133.0,87.0,23.8,Normal
+69,Male,62.0,Accountant,5.7,5.0,45.0,8.0,75.0,5567.0,Sleep Apnea,142.0,93.0,21.8,Normal
+16,Female,48.0,Engineer,5.7,4.4,40.0,9.0,74.0,4753.0,Sleep Apnea,141.0,89.0,23.7,Normal
+154,Male,62.0,Accountant,7.3,6.8,66.0,6.0,66.0,7969.0,Sleep Apnea,141.0,90.0,26.4,Overweight
+334,Female,49.0,Student,6.5,7.1,79.0,5.0,65.0,9058.0,Sleep Apnea,127.0,85.0,21.2,Normal
+89,Female,39.0,Engineer,6.5,5.6,73.0,8.0,71.0,7390.0,Sleep Apnea,124.0,87.0,17.8,Underweight
+570,Female,62.0,Student,4.2,3.4,36.0,8.0,76.0,3940.0,Sleep Apnea,133.0,82.0,29.8,Overweight
+118,Male,41.0,Software Developer,7.7,6.3,26.0,7.0,75.0,6746.0,Sleep Apnea,131.0,86.0,22.6,Normal
+545,Female,33.0,Student,5.3,3.8,56.0,9.0,71.0,4064.0,Sleep Apnea,141.0,93.0,28.2,Overweight
+423,Female,59.0,Accountant,7.2,7.1,91.0,7.0,65.0,9794.0,Sleep Apnea,131.0,81.0,25.2,Overweight
+34,Female,36.0,Nurse,7.1,6.6,73.0,7.0,72.0,7555.0,Sleep Apnea,120.0,79.0,23.3,Normal
+1,Male,47.0,Accountant,6.4,5.6,60.0,7.0,64.0,8232.0,Sleep Apnea,145.0,98.0,26.7,Overweight
+600,Female,47.0,Software Developer,5.5,3.4,53.0,10.0,81.0,6260.0,Sleep Apnea,147.0,99.0,26.4,Overweight
+544,Male,58.0,Engineer,9.5,8.8,55.0,7.0,74.0,5345.0,Sleep Apnea,143.0,91.0,30.9,Obese
+362,Female,37.0,Doctor,7.6,5.2,64.0,9.0,75.0,6465.0,Sleep Apnea,126.0,82.0,27.2,Overweight
+336,Female,63.0,Engineer,6.9,7.0,56.0,7.0,71.0,10616.0,Sleep Apnea,134.0,92.0,21.5,Normal
+297,Female,42.0,Software Developer,5.9,5.6,90.0,9.0,66.0,9119.0,Sleep Apnea,138.0,91.0,28.6,Overweight
+246,Male,18.0,Engineer,6.7,7.0,56.0,6.0,70.0,5018.0,Sleep Apnea,132.0,84.0,28.5,Overweight
+23,Male,25.0,Accountant,6.1,5.4,41.0,6.0,78.0,5696.0,Sleep Apnea,126.0,80.0,25.3,Overweight
+447,Male,29.0,Doctor,7.6,7.7,85.0,7.0,60.0,6746.0,Sleep Apnea,133.0,87.0,28.3,Overweight
+117,Male,42.0,Nurse,7.4,7.7,77.0,8.0,66.0,7721.0,Sleep Apnea,132.0,79.0,26.3,Overweight
+90,Female,55.0,Software Developer,9.5,7.5,43.0,6.0,69.0,6746.0,Sleep Apnea,131.0,85.0,24.2,Normal
+354,Male,38.0,Software Developer,8.4,7.4,28.0,7.0,79.0,4795.0,Sleep Apnea,135.0,85.0,22.2,Normal
+213,Female,50.0,Doctor,7.3,7.1,76.0,7.0,70.0,7552.0,Sleep Apnea,134.0,87.0,27.6,Overweight
+19,Female,20.0,Manager,7.0,7.3,27.0,6.0,74.0,3299.0,Sleep Apnea,129.0,86.0,26.5,Overweight
+501,Male,41.0,Doctor,8.4,6.4,32.0,8.0,84.0,3108.0,Sleep Apnea,125.0,78.0,24.8,Normal
+516,Male,41.0,Accountant,6.8,4.6,25.0,9.0,74.0,3850.0,Sleep Apnea,136.0,88.0,18.8,Normal
+145,Female,56.0,Student,6.4,5.7,29.0,8.0,71.0,3678.0,Sleep Apnea,139.0,88.0,24.8,Normal
+285,Male,57.0,Teacher,7.3,7.0,68.0,5.0,69.0,9813.0,Insomnia,137.0,90.0,29.5,Overweight
+276,Male,42.0,Doctor,6.4,5.3,55.0,8.0,77.0,6954.0,Sleep Apnea,132.0,89.0,25.2,Overweight
+547,Male,43.0,Accountant,8.5,8.4,51.0,6.0,64.0,7744.0,Sleep Apnea,131.0,83.0,20.9,Normal
+365,Male,63.0,Software Developer,5.7,5.4,83.0,8.0,69.0,7947.0,Sleep Apnea,132.0,87.0,25.5,Overweight
+391,Female,34.0,Nurse,8.9,7.5,47.0,7.0,60.0,4587.0,Sleep Apnea,130.0,84.0,21.5,Normal
+317,Female,44.0,Teacher,7.0,5.5,38.0,8.0,77.0,4610.0,Sleep Apnea,142.0,100.0,22.5,Normal
+579,Female,30.0,Doctor,9.6,8.5,38.0,6.0,73.0,4545.0,Sleep Apnea,114.5,75.0,17.5,Underweight
+406,Female,62.0,Accountant,7.4,7.9,79.0,5.0,66.0,9575.0,Sleep Apnea,144.0,95.0,28.3,Overweight
+168,Male,41.0,Teacher,7.0,6.1,24.0,6.0,73.0,3700.0,Sleep Apnea,135.0,90.0,32.5,Obese
+55,Male,44.0,Nurse,7.1,6.4,52.0,7.0,62.0,4045.0,Sleep Apnea,124.0,80.0,19.4,Normal
+435,Male,21.0,Teacher,7.7,7.5,56.0,6.0,68.0,5940.0,Insomnia,128.0,85.0,24.3,Normal
+47,Male,40.0,Manager,8.1,8.1,56.0,4.0,67.0,7273.0,Sleep Apnea,133.0,86.0,23.6,Normal
+94,Male,63.0,Engineer,7.1,5.4,37.0,8.0,71.0,3056.0,Sleep Apnea,141.0,91.0,23.0,Normal
+266,Female,51.0,Engineer,8.5,7.8,77.0,7.0,68.0,8596.0,Sleep Apnea,128.0,83.0,25.1,Normal
+109,Male,40.0,Teacher,8.2,8.3,53.0,5.0,73.0,6760.0,Sleep Apnea,126.0,83.0,20.2,Normal
+565,Female,42.0,Software Developer,6.0,6.5,86.0,8.0,69.0,9089.0,Sleep Apnea,136.0,81.0,27.5,Overweight
+86,Female,56.0,Engineer,5.7,4.6,29.0,7.0,78.0,3473.0,Sleep Apnea,134.0,85.0,23.9,Normal
+486,Male,58.0,Software Developer,7.4,8.0,68.0,5.0,61.0,7520.0,Sleep Apnea,140.0,93.0,24.8,Normal
+442,Male,59.0,Engineer,6.6,5.3,22.0,7.0,77.0,4843.0,Sleep Apnea,133.0,86.0,19.0,Normal
+306,Male,52.0,Student,5.9,4.7,32.0,8.0,79.0,4861.0,Sleep Apnea,132.0,87.0,23.2,Normal
+466,Female,36.0,Teacher,7.3,5.7,38.0,8.0,67.0,3986.0,Sleep Apnea,128.0,80.0,28.8,Overweight
+219,Male,49.0,Manager,5.5,4.2,63.0,7.0,73.0,7490.0,Sleep Apnea,134.0,86.0,33.2,Obese
+400,Male,42.0,Nurse,7.7,7.1,51.0,7.0,71.0,5557.0,Sleep Apnea,129.0,82.0,21.4,Normal
+258,Male,20.0,Teacher,7.0,6.8,50.0,7.0,64.0,7333.0,Sleep Apnea,130.0,85.0,23.5,Normal
+478,Male,25.0,Teacher,9.5,9.8,76.0,3.0,66.0,8942.0,Sleep Apnea,127.0,86.0,28.5,Overweight
+70,Male,24.0,Engineer,6.9,5.8,47.0,8.0,78.0,5446.0,Sleep Apnea,121.0,78.0,18.4,Underweight
+272,Male,27.0,Nurse,7.0,6.0,35.0,7.0,78.0,4228.0,Sleep Apnea,133.0,86.0,28.2,Overweight
+409,Female,53.0,Student,6.3,6.2,66.0,6.0,67.0,7322.0,Sleep Apnea,138.0,90.0,21.2,Normal
+594,Female,51.0,Doctor,6.2,6.0,71.0,8.0,74.0,8110.0,Sleep Apnea,128.0,82.0,23.4,Normal
+312,Female,26.0,Student,7.5,6.7,36.0,7.0,77.0,6029.0,Sleep Apnea,121.0,81.0,26.9,Overweight
+200,Female,39.0,Doctor,7.5,7.3,56.0,6.0,68.0,6020.0,Sleep Apnea,126.0,87.0,22.5,Normal
+487,Male,56.0,Teacher,9.1,7.7,43.0,6.0,74.0,6572.0,Insomnia,144.0,95.0,31.2,Obese
+150,Male,25.0,Software Developer,6.7,5.1,50.0,9.0,75.0,6061.0,Sleep Apnea,131.0,86.0,30.2,Obese
+125,Female,55.0,Manager,9.0,7.7,57.0,6.0,74.0,6612.0,Sleep Apnea,134.0,85.0,30.2,Obese
+434,Male,33.0,Accountant,4.7,4.4,57.0,8.0,64.0,7131.0,Sleep Apnea,126.0,79.0,22.7,Normal
+523,Male,30.0,Nurse,6.3,5.0,60.0,10.0,75.0,7027.0,Sleep Apnea,140.0,91.0,22.0,Normal
+186,Male,46.0,Student,9.7,9.0,89.0,5.0,68.0,8143.0,Sleep Apnea,138.0,88.0,29.9,Overweight
+229,Female,59.0,Doctor,8.7,8.3,75.0,7.0,64.0,8966.0,Sleep Apnea,137.0,88.0,22.4,Normal
+500,Male,38.0,Accountant,8.5,8.7,93.0,6.0,69.0,9057.0,Sleep Apnea,125.0,81.0,21.1,Normal
+249,Female,57.0,Nurse,8.2,8.7,60.0,6.0,65.0,6546.0,Sleep Apnea,147.0,96.0,32.2,Obese
+265,Female,58.0,Manager,6.2,5.6,26.0,7.0,67.0,3631.0,Sleep Apnea,142.0,92.0,17.5,Underweight
+251,Male,65.0,Doctor,7.4,6.7,76.0,6.0,71.0,7808.0,Sleep Apnea,135.0,87.0,23.4,Normal
+450,Male,23.0,Manager,7.4,7.4,76.0,5.0,62.0,8426.0,Sleep Apnea,131.0,80.0,27.5,Overweight
+371,Male,32.0,Engineer,7.7,7.6,78.0,6.0,67.0,6746.0,Sleep Apnea,119.0,72.5,23.8,Normal
+558,Female,58.0,Software Developer,6.0,5.2,45.0,9.0,73.0,4329.0,Sleep Apnea,150.0,100.5,22.4,Normal
+474,Male,43.0,Manager,7.5,7.4,56.0,5.0,66.0,9211.0,Sleep Apnea,133.0,86.0,22.1,Normal
+115,Female,62.0,Accountant,7.3,6.7,47.0,5.0,74.0,5412.0,Sleep Apnea,128.0,79.0,20.6,Normal
+204,Female,62.0,Doctor,5.8,5.3,52.0,7.0,67.0,6746.0,Insomnia,136.0,88.0,23.8,Normal
+142,Male,54.0,Student,7.4,7.9,95.0,6.0,70.0,11594.0,Sleep Apnea,134.0,86.0,28.5,Overweight
+342,Male,37.0,Student,7.3,6.3,86.0,7.0,72.0,9730.0,Sleep Apnea,139.0,85.0,28.9,Overweight
+8,Female,42.0,Nurse,4.8,4.6,56.0,7.0,73.0,4421.0,Insomnia,132.0,85.0,23.8,Normal
+527,Female,58.0,Accountant,4.9,3.1,26.0,10.0,73.0,4049.0,Sleep Apnea,146.0,94.0,21.4,Normal
+20,Male,24.0,Teacher,6.5,5.6,92.0,7.0,62.0,10555.0,Sleep Apnea,136.0,81.0,25.5,Overweight
+173,Female,18.0,Teacher,5.9,5.5,24.0,7.0,79.0,2020.0,Insomnia,114.5,72.5,18.2,Underweight
+458,Female,55.0,Manager,8.1,7.6,87.0,6.0,72.0,10073.0,Sleep Apnea,139.0,82.0,30.9,Obese
+57,Female,54.0,Student,6.8,5.9,38.0,8.0,81.0,4557.0,Sleep Apnea,129.0,79.0,22.4,Normal
+303,Male,28.0,Student,5.7,4.1,39.0,8.0,74.0,4660.0,Sleep Apnea,131.0,89.0,28.9,Overweight
+440,Male,57.0,Doctor,8.4,8.7,85.0,7.0,71.0,8505.0,Sleep Apnea,131.0,85.0,18.3,Underweight
+457,Male,39.0,Manager,7.3,6.8,75.0,5.0,67.0,8594.0,Sleep Apnea,119.0,79.0,17.5,Underweight
+363,Male,58.0,Student,6.4,5.1,85.0,6.0,68.0,6746.0,Sleep Apnea,136.0,87.0,31.0,Obese
+582,Female,62.0,Doctor,6.3,6.1,62.0,7.0,78.0,8530.0,Sleep Apnea,139.0,90.0,20.2,Normal
+50,Female,58.0,Accountant,7.6,6.3,61.0,7.0,75.0,7993.0,Sleep Apnea,144.0,91.0,25.9,Overweight
+405,Male,24.0,Engineer,6.6,5.5,59.0,6.0,70.0,7497.0,Sleep Apnea,133.0,91.0,34.6,Obese
+531,Female,37.0,Manager,7.6,6.2,51.0,8.0,73.0,4955.0,Sleep Apnea,135.0,82.0,31.3,Obese
+221,Male,19.0,Accountant,7.7,6.6,47.0,7.0,65.0,6559.0,Sleep Apnea,128.0,79.0,27.0,Overweight
+351,Female,22.0,Doctor,5.7,5.2,67.0,7.0,74.0,7625.0,Insomnia,128.0,89.0,27.7,Overweight
+299,Male,21.0,Teacher,9.7,8.9,50.0,6.0,78.0,4664.0,Sleep Apnea,127.0,81.0,24.3,Normal
+43,Female,59.0,Accountant,6.2,5.7,49.0,7.0,77.0,5535.0,Sleep Apnea,136.0,84.0,22.7,Normal
+422,Female,21.0,Engineer,7.9,7.0,70.0,6.0,69.0,7859.0,Sleep Apnea,131.0,90.0,27.8,Overweight
+525,Male,58.0,Software Developer,6.4,6.2,75.0,7.0,66.0,8025.0,Sleep Apnea,138.0,87.0,32.6,Obese
+375,Female,25.0,Student,8.9,6.7,39.0,8.0,66.0,6157.0,Sleep Apnea,136.0,88.0,27.2,Overweight
+279,Male,44.0,Student,7.5,6.7,34.0,6.0,73.0,3568.0,Sleep Apnea,137.0,93.0,17.6,Underweight
+383,Female,44.0,Software Developer,8.1,6.4,20.0,8.0,76.0,2677.0,Sleep Apnea,125.0,81.0,22.0,Normal
+403,Male,44.0,Manager,8.7,8.5,27.0,4.0,69.0,5342.0,Sleep Apnea,136.0,85.0,20.6,Normal
+417,Female,36.0,Manager,7.1,5.7,35.0,8.0,75.0,3930.0,Sleep Apnea,124.0,78.0,24.9,Normal
+155,Male,44.0,Student,7.0,7.6,67.0,5.0,63.0,6746.0,Sleep Apnea,129.0,83.0,29.3,Overweight
+127,Male,52.0,Nurse,6.9,6.0,54.0,6.0,67.0,6746.0,Insomnia,119.0,73.0,19.0,Normal
+313,Male,36.0,Nurse,5.5,4.8,49.0,8.0,63.0,6312.0,Sleep Apnea,134.0,92.0,25.5,Overweight
+347,Female,64.0,Nurse,4.2,3.1,23.0,10.0,80.0,4020.0,Sleep Apnea,125.0,85.0,24.2,Normal
+452,Female,35.0,Engineer,8.3,7.4,39.0,7.0,73.0,3588.0,Sleep Apnea,130.0,89.0,21.9,Normal
+175,Female,58.0,Accountant,7.8,7.3,20.0,6.0,82.0,3668.0,Sleep Apnea,127.0,87.0,21.2,Normal
+32,Male,33.0,Nurse,5.3,5.2,77.0,7.0,64.0,8117.0,Insomnia,133.0,87.0,26.7,Overweight
+114,Male,54.0,Manager,5.3,5.3,80.0,9.0,66.0,9485.0,Insomnia,143.0,99.0,27.4,Overweight
+24,Female,38.0,Nurse,6.4,5.6,35.0,8.0,75.0,5535.0,Sleep Apnea,132.0,86.0,33.5,Obese
+174,Female,52.0,Teacher,8.1,8.1,83.0,5.0,69.0,9637.0,Sleep Apnea,138.0,89.0,28.1,Overweight
+319,Female,30.0,Teacher,6.7,5.2,25.0,8.0,81.0,2953.0,Sleep Apnea,126.0,78.0,24.3,Normal
+67,Female,42.0,Engineer,7.3,6.7,41.0,7.0,75.0,6019.0,Sleep Apnea,130.0,89.0,17.5,Underweight
+58,Male,48.0,Software Developer,9.1,7.1,79.0,7.0,71.0,10099.0,Sleep Apnea,137.0,89.0,31.4,Obese
+372,Female,38.0,Doctor,8.7,8.2,56.0,6.0,67.0,7475.0,Sleep Apnea,134.0,88.0,26.9,Overweight
+223,Female,24.0,Software Developer,6.3,7.0,87.0,6.0,64.0,10734.0,Sleep Apnea,132.0,86.0,26.4,Overweight
+18,Male,30.0,Nurse,7.3,7.2,28.0,4.0,69.0,2480.0,Sleep Apnea,122.0,79.0,21.6,Normal
+301,Male,18.0,Software Developer,6.5,5.5,68.0,7.0,72.0,6746.0,Insomnia,127.0,79.0,26.7,Overweight
+256,Male,58.0,Engineer,6.7,5.9,51.0,7.0,78.0,5428.0,Insomnia,148.0,100.5,21.9,Normal
+353,Male,47.0,Software Developer,7.0,6.1,52.0,7.0,69.0,6285.0,Sleep Apnea,131.0,84.0,24.4,Normal
+580,Male,19.0,Nurse,8.7,7.0,42.0,7.0,71.0,5071.0,Sleep Apnea,133.0,85.0,24.9,Normal
+191,Female,22.0,Doctor,7.1,6.3,95.0,5.0,62.0,9882.0,Sleep Apnea,131.0,91.0,33.9,Obese
+322,Male,45.0,Nurse,6.8,5.4,23.0,8.0,69.0,1804.0,Sleep Apnea,140.0,95.0,21.1,Normal
+533,Male,56.0,Nurse,8.3,7.4,43.0,6.0,76.0,5355.0,Sleep Apnea,144.0,96.0,25.0,Overweight
+273,Male,23.0,Teacher,8.9,7.6,33.0,7.0,76.0,4142.0,Sleep Apnea,132.0,82.0,22.0,Normal
+95,Female,22.0,Accountant,5.9,6.0,60.0,6.0,68.0,5175.0,Insomnia,131.0,88.0,24.3,Normal
+181,Female,60.0,Accountant,5.9,5.3,37.0,6.0,73.0,4276.0,Sleep Apnea,149.0,95.0,33.1,Obese
+335,Male,39.0,Manager,7.5,5.6,32.0,9.0,71.0,3464.0,Sleep Apnea,122.0,78.0,20.9,Normal
+332,Male,51.0,Engineer,5.8,4.7,56.0,9.0,78.0,6746.0,Sleep Apnea,140.0,87.0,29.7,Overweight
+588,Male,46.0,Engineer,6.9,6.5,67.0,7.0,75.0,7299.0,Sleep Apnea,127.0,82.0,25.1,Normal
+6,Female,43.0,Accountant,7.0,6.1,29.0,7.0,78.0,2964.0,Sleep Apnea,137.0,90.0,26.0,Overweight
+46,Female,33.0,Accountant,6.3,7.2,43.0,5.0,81.0,4474.0,Sleep Apnea,133.0,82.0,25.5,Overweight
+537,Male,52.0,Software Developer,6.4,6.8,91.0,5.0,72.0,8579.0,Sleep Apnea,130.0,89.0,21.8,Normal
+480,Male,58.0,Software Developer,6.2,4.6,60.0,8.0,77.0,6301.0,Sleep Apnea,147.0,96.0,29.6,Overweight
+384,Male,49.0,Teacher,8.7,9.1,74.0,5.0,70.0,8079.0,Sleep Apnea,129.0,86.0,25.2,Overweight
+17,Female,29.0,Software Developer,5.8,4.9,62.0,8.0,79.0,7801.0,Sleep Apnea,130.0,89.0,30.4,Obese
+49,Female,64.0,Doctor,7.0,8.9,73.0,6.0,69.0,6837.0,Sleep Apnea,142.0,92.0,25.0,Overweight
+586,Female,32.0,Student,6.6,5.6,66.0,8.0,68.0,6417.0,Sleep Apnea,118.0,77.0,22.8,Normal
+494,Female,36.0,Teacher,8.0,6.6,46.0,8.0,72.0,5264.0,Sleep Apnea,134.0,86.0,19.0,Normal
+4,Male,24.0,Manager,5.9,6.0,76.0,6.0,78.0,7625.0,Sleep Apnea,124.0,81.0,18.9,Normal
+330,Female,45.0,Accountant,6.0,6.2,77.0,7.0,67.0,6746.0,Insomnia,138.0,86.0,27.3,Overweight
+444,Male,35.0,Software Developer,7.9,6.9,50.0,7.0,74.0,6200.0,Sleep Apnea,127.0,79.0,23.5,Normal
+557,Female,23.0,Doctor,7.2,7.0,72.0,8.0,71.0,8241.0,Sleep Apnea,134.0,89.0,18.8,Normal
+439,Male,38.0,Student,5.9,5.6,82.0,8.0,75.0,8106.0,Sleep Apnea,135.0,84.0,20.2,Normal
+305,Female,40.0,Software Developer,6.9,5.6,26.0,7.0,70.0,3079.0,Sleep Apnea,138.0,89.0,25.1,Normal
+226,Male,22.0,Manager,7.2,6.1,35.0,8.0,68.0,3775.0,Sleep Apnea,125.0,81.0,18.6,Normal
+27,Male,34.0,Engineer,6.7,6.0,56.0,7.0,80.0,6015.0,Sleep Apnea,119.0,80.0,17.5,Underweight
+430,Female,34.0,Student,6.3,6.3,74.0,7.0,72.0,9220.0,Sleep Apnea,129.0,90.0,31.1,Obese
+264,Female,55.0,Engineer,6.7,6.5,75.0,7.0,72.0,7589.0,Sleep Apnea,141.0,90.0,28.7,Overweight
+51,Female,41.0,Student,8.5,8.6,83.0,5.0,64.0,10306.0,Sleep Apnea,118.0,74.0,17.5,Underweight
+230,Male,19.0,Manager,7.5,7.3,81.0,6.0,68.0,7447.0,Sleep Apnea,129.0,82.0,27.0,Overweight
+38,Female,32.0,Engineer,9.3,9.2,47.0,5.0,79.0,5918.0,Sleep Apnea,133.0,86.0,25.1,Overweight
+158,Female,36.0,Student,6.6,7.1,46.0,5.0,73.0,5377.0,Sleep Apnea,126.0,85.0,26.0,Overweight
+238,Male,27.0,Nurse,7.8,7.5,48.0,7.0,70.0,5680.0,Sleep Apnea,130.0,85.0,22.3,Normal
+581,Male,47.0,Engineer,6.7,6.8,45.0,6.0,68.0,5679.0,Sleep Apnea,122.0,79.0,22.4,Normal
+176,Male,63.0,Accountant,7.1,6.9,71.0,5.0,67.0,8377.0,Sleep Apnea,138.0,95.0,26.8,Overweight
+506,Male,26.0,Manager,5.2,3.7,45.0,9.0,67.0,3815.0,Sleep Apnea,133.0,89.0,28.9,Overweight
+355,Female,55.0,Teacher,7.5,6.5,94.0,7.0,72.0,9152.0,Sleep Apnea,140.0,94.0,27.9,Overweight
+195,Female,38.0,Student,6.5,7.1,92.0,6.0,64.0,11281.0,Sleep Apnea,122.0,82.0,25.1,Normal
+576,Male,34.0,Student,8.6,6.7,42.0,8.0,74.0,6668.0,Sleep Apnea,123.0,75.0,26.0,Overweight
+329,Male,38.0,Engineer,5.6,5.2,60.0,9.0,76.0,6570.0,Sleep Apnea,141.0,90.0,25.2,Overweight
+585,Male,38.0,Nurse,6.9,5.8,53.0,7.0,75.0,7287.0,Sleep Apnea,149.0,94.0,25.1,Overweight
+517,Female,65.0,Nurse,5.1,3.0,56.0,9.0,80.0,4284.0,Sleep Apnea,139.0,88.0,26.8,Overweight
+68,Male,59.0,Doctor,7.6,6.6,38.0,6.0,66.0,3893.0,Sleep Apnea,128.0,88.0,20.6,Normal
+323,Female,39.0,Student,8.7,8.8,85.0,5.0,72.0,9059.0,Sleep Apnea,135.0,85.0,22.1,Normal
+169,Male,24.0,Accountant,8.1,7.4,67.0,8.0,69.0,7695.0,Sleep Apnea,131.0,81.0,27.5,Overweight
+554,Male,61.0,Teacher,6.8,4.0,38.0,10.0,76.0,3892.0,Sleep Apnea,138.0,91.0,17.5,Underweight
+163,Male,63.0,Doctor,8.3,6.6,36.0,5.0,72.0,4285.0,Sleep Apnea,138.0,91.0,26.6,Overweight
+310,Male,22.0,Nurse,7.2,6.5,79.0,6.0,60.0,8489.0,Sleep Apnea,128.0,83.0,30.4,Obese
+194,Male,57.0,Nurse,8.6,7.4,37.0,6.0,65.0,6006.0,Sleep Apnea,134.0,84.0,27.8,Overweight
+153,Female,22.0,Teacher,7.4,6.6,82.0,7.0,68.0,10282.0,Sleep Apnea,135.0,84.0,25.0,Overweight
+438,Female,18.0,Software Developer,4.3,4.3,46.0,9.0,71.0,6356.0,Sleep Apnea,130.0,85.0,21.3,Normal
+341,Female,51.0,Teacher,9.5,8.0,24.0,6.0,75.0,3321.0,Sleep Apnea,133.0,93.0,21.8,Normal
+589,Female,45.0,Teacher,9.5,9.3,56.0,5.0,59.0,7485.0,Insomnia,132.0,85.0,21.7,Normal
+337,Female,25.0,Student,6.3,5.1,28.0,6.0,82.0,2859.0,Sleep Apnea,137.0,87.0,31.9,Obese
+104,Male,26.0,Accountant,6.9,6.6,85.0,6.0,77.0,9870.0,Sleep Apnea,135.0,84.0,34.2,Obese
+396,Female,48.0,Student,6.5,6.1,94.0,6.0,67.0,9504.0,Sleep Apnea,145.0,97.0,25.0,Overweight
+75,Female,47.0,Manager,7.5,6.6,46.0,6.0,71.0,5453.0,Sleep Apnea,136.0,91.0,26.9,Overweight
+555,Female,32.0,Nurse,7.4,7.2,80.0,6.0,71.0,9620.0,Sleep Apnea,128.0,84.0,26.3,Overweight
+584,Male,39.0,Accountant,7.6,6.3,67.0,8.0,68.0,8218.0,Sleep Apnea,139.0,82.0,27.3,Overweight
+120,Male,46.0,Teacher,7.4,6.5,21.0,5.0,70.0,3104.0,Sleep Apnea,137.0,86.0,27.1,Overweight
+519,Male,52.0,Teacher,8.4,6.1,56.0,7.0,80.0,4696.0,Sleep Apnea,137.0,94.0,29.0,Overweight
+415,Male,42.0,Engineer,4.8,3.1,38.0,8.0,73.0,3900.0,Sleep Apnea,129.0,84.0,22.4,Normal
+488,Female,65.0,Teacher,7.5,5.2,35.0,8.0,83.0,5756.0,Insomnia,133.0,86.0,32.4,Obese
+208,Female,23.0,Manager,7.2,7.7,78.0,6.0,73.0,9936.0,Sleep Apnea,122.0,78.0,29.4,Overweight
+350,Male,31.0,Engineer,4.5,4.4,76.0,8.0,76.0,8292.0,Sleep Apnea,127.0,88.0,32.1,Obese
+357,Male,37.0,Accountant,6.0,5.4,43.0,8.0,72.0,6445.0,Sleep Apnea,133.0,86.0,19.2,Normal
+345,Female,24.0,Student,6.8,6.8,94.0,6.0,65.0,10027.0,Sleep Apnea,125.0,77.0,27.8,Overweight
+410,Male,42.0,Student,8.8,8.7,94.0,6.0,67.0,9745.0,Sleep Apnea,149.0,95.0,33.9,Obese
+9,Male,64.0,Doctor,7.0,5.2,48.0,9.0,71.0,7193.0,Sleep Apnea,138.0,90.0,27.9,Overweight
+382,Female,51.0,Student,5.3,6.7,93.0,6.0,68.0,10976.0,Sleep Apnea,129.0,85.0,31.9,Obese
+37,Female,29.0,Engineer,6.3,6.6,77.0,7.0,73.0,9397.0,Sleep Apnea,134.0,87.0,27.5,Overweight
+140,Male,61.0,Teacher,6.6,5.9,84.0,7.0,69.0,10275.0,Sleep Apnea,133.0,86.0,34.0,Obese
+254,Male,29.0,Student,7.0,6.9,94.0,7.0,78.0,9435.0,Sleep Apnea,127.0,85.0,20.2,Normal
+304,Female,60.0,Doctor,4.9,4.1,22.0,9.0,71.0,3272.0,Sleep Apnea,134.0,87.0,22.4,Normal
+395,Female,43.0,Nurse,7.9,7.1,25.0,6.0,73.0,4359.0,Sleep Apnea,114.5,72.5,17.5,Underweight
+60,Female,31.0,Manager,7.5,7.4,56.0,5.0,67.0,8510.0,Sleep Apnea,133.0,82.0,28.4,Overweight
+112,Female,43.0,Doctor,7.5,7.0,89.0,7.0,69.0,7826.0,Sleep Apnea,131.0,91.0,29.1,Overweight
+368,Male,33.0,Software Developer,6.1,6.3,89.0,6.0,59.0,11209.0,Insomnia,136.0,88.0,25.1,Normal
+425,Male,57.0,Software Developer,6.6,7.4,92.0,7.0,66.0,9535.0,Sleep Apnea,141.0,93.0,20.8,Normal
+263,Male,23.0,Engineer,6.0,7.4,95.0,4.0,65.0,11544.0,Sleep Apnea,114.5,72.5,24.5,Normal
+520,Female,41.0,Software Developer,5.8,4.3,25.0,9.0,80.0,3573.0,Sleep Apnea,139.0,92.0,26.5,Overweight
+298,Male,20.0,Manager,6.1,4.9,37.0,8.0,75.0,4402.0,Sleep Apnea,124.0,80.0,21.1,Normal
+151,Female,64.0,Engineer,6.6,7.5,76.0,7.0,71.0,7892.0,Sleep Apnea,133.0,91.0,25.6,Overweight
+267,Male,57.0,Nurse,6.8,7.3,56.0,6.0,74.0,9147.0,Sleep Apnea,145.0,97.0,28.6,Overweight
+524,Female,29.0,Nurse,8.6,7.3,82.0,7.0,70.0,8632.0,Sleep Apnea,136.0,86.0,29.1,Overweight
+536,Male,20.0,Manager,6.5,6.8,59.0,7.0,70.0,6300.0,Sleep Apnea,126.0,86.0,22.0,Normal
+39,Male,56.0,Doctor,7.0,7.0,56.0,6.0,61.0,8077.0,Sleep Apnea,138.0,92.0,29.3,Overweight
+437,Female,61.0,Student,6.7,6.0,54.0,7.0,75.0,7202.0,Sleep Apnea,129.0,81.0,23.2,Normal
+308,Female,26.0,Teacher,5.2,5.0,68.0,5.0,67.0,7242.0,Sleep Apnea,131.0,87.0,33.2,Obese
+199,Male,33.0,Engineer,5.8,5.8,62.0,7.0,74.0,8604.0,Insomnia,123.0,79.0,23.1,Normal
+471,Female,50.0,Manager,9.8,9.1,45.0,4.0,71.0,5378.0,Sleep Apnea,122.0,80.0,24.2,Normal
+497,Male,58.0,Teacher,6.6,4.9,29.0,7.0,67.0,4524.0,Sleep Apnea,145.0,97.0,29.0,Overweight
+147,Male,43.0,Manager,5.9,3.9,32.0,9.0,81.0,6746.0,Insomnia,136.0,88.0,27.3,Overweight
+546,Male,41.0,Accountant,8.4,7.0,32.0,8.0,77.0,3803.0,Sleep Apnea,139.0,88.0,21.1,Normal
+538,Male,35.0,Engineer,7.8,8.5,74.0,3.0,68.0,9149.0,Sleep Apnea,129.0,92.0,29.4,Overweight
+148,Male,33.0,Nurse,5.9,3.9,43.0,8.0,81.0,5479.0,Sleep Apnea,124.0,81.0,26.7,Overweight
+426,Male,20.0,Accountant,4.7,2.6,21.0,7.0,72.0,4526.0,Sleep Apnea,136.0,88.0,25.6,Overweight
+349,Male,63.0,Teacher,5.0,4.4,32.0,9.0,76.0,3213.0,Sleep Apnea,150.5,100.5,28.5,Overweight
+326,Male,63.0,Engineer,7.8,6.4,43.0,7.0,71.0,4133.0,Sleep Apnea,148.0,95.0,26.5,Overweight
+397,Male,43.0,Nurse,6.9,6.2,36.0,6.0,62.0,3164.0,Sleep Apnea,131.0,91.0,19.0,Normal
+124,Male,23.0,Accountant,8.6,8.2,56.0,4.0,69.0,7854.0,Insomnia,120.0,83.0,24.5,Normal
+510,Male,20.0,Student,7.2,5.8,36.0,7.0,67.0,6746.0,Sleep Apnea,119.0,72.5,22.4,Normal
+97,Male,52.0,Doctor,7.0,6.6,24.0,7.0,74.0,2298.0,Sleep Apnea,135.0,85.0,27.7,Overweight
+144,Male,30.0,Software Developer,8.6,9.4,86.0,5.0,61.0,10184.0,Sleep Apnea,128.0,87.0,23.0,Normal
+240,Female,61.0,Accountant,6.1,5.8,34.0,6.0,71.0,5491.0,Sleep Apnea,137.0,89.0,26.2,Overweight
+381,Male,46.0,Doctor,6.8,6.9,54.0,6.0,69.0,7374.0,Sleep Apnea,137.0,93.0,25.7,Overweight
+98,Female,46.0,Nurse,7.0,4.8,90.0,9.0,82.0,9610.0,Sleep Apnea,133.0,86.0,28.0,Overweight
+325,Female,29.0,Software Developer,7.0,6.0,61.0,8.0,67.0,5276.0,Sleep Apnea,131.0,83.0,33.7,Obese
+280,Male,48.0,Teacher,6.6,7.6,80.0,5.0,69.0,10102.0,Sleep Apnea,134.0,92.0,17.5,Underweight
+294,Male,65.0,Doctor,6.6,7.3,91.0,6.0,63.0,9683.0,Sleep Apnea,138.0,86.0,25.5,Overweight
+484,Female,44.0,Manager,7.6,6.4,54.0,7.0,69.0,7037.0,Sleep Apnea,137.0,88.0,26.6,Overweight
+123,Female,58.0,Software Developer,8.0,7.1,55.0,7.0,67.0,7188.0,Sleep Apnea,137.0,91.0,31.9,Obese
+184,Female,23.0,Accountant,6.8,6.5,40.0,6.0,79.0,6746.0,Sleep Apnea,129.0,78.0,25.1,Overweight
+203,Male,42.0,Doctor,7.0,6.7,94.0,6.0,64.0,10525.0,Sleep Apnea,123.0,72.5,20.5,Normal
+324,Female,24.0,Student,8.1,8.3,85.0,5.0,65.0,10433.0,Sleep Apnea,126.0,82.0,19.2,Normal
+247,Female,25.0,Accountant,7.1,6.3,76.0,9.0,72.0,9161.0,Sleep Apnea,124.0,84.0,19.9,Normal
+424,Female,58.0,Engineer,6.5,6.0,83.0,9.0,64.0,8565.0,Sleep Apnea,135.0,86.0,25.7,Overweight
+412,Male,56.0,Student,6.8,6.6,87.0,7.0,72.0,9965.0,Sleep Apnea,142.0,87.0,34.1,Obese
+568,Male,37.0,Teacher,6.9,5.3,43.0,8.0,79.0,6746.0,Sleep Apnea,132.0,89.0,26.5,Overweight
+416,Female,58.0,Student,7.9,6.9,78.0,8.0,72.0,9964.0,Sleep Apnea,135.0,87.0,22.4,Normal
+535,Female,47.0,Manager,6.8,6.1,53.0,7.0,74.0,6962.0,Sleep Apnea,137.0,96.0,26.9,Overweight
+394,Female,38.0,Engineer,7.1,6.3,56.0,8.0,68.0,7195.0,Sleep Apnea,133.0,90.0,22.6,Normal
+126,Female,23.0,Student,8.4,7.5,50.0,7.0,77.0,6683.0,Sleep Apnea,128.0,84.0,25.1,Normal
+432,Female,26.0,Accountant,5.9,4.9,62.0,7.0,67.0,7594.0,Insomnia,140.0,95.0,25.5,Overweight
+518,Male,46.0,Teacher,7.1,7.5,95.0,7.0,72.0,10902.0,Sleep Apnea,131.0,84.0,21.0,Normal
+224,Male,49.0,Nurse,7.0,5.3,22.0,7.0,72.0,3568.0,Sleep Apnea,132.0,91.0,23.1,Normal
+343,Female,61.0,Engineer,8.0,7.6,34.0,6.0,75.0,1854.0,Sleep Apnea,133.0,86.0,23.6,Normal
+54,Male,56.0,Manager,6.0,4.6,25.0,9.0,78.0,4129.0,Sleep Apnea,138.0,93.0,27.6,Overweight
+220,Female,65.0,Teacher,5.3,5.1,63.0,7.0,74.0,7599.0,Sleep Apnea,132.0,89.0,19.2,Normal
+130,Female,49.0,Doctor,7.1,6.6,61.0,6.0,78.0,7976.0,Insomnia,135.0,89.0,21.6,Normal
+549,Female,51.0,Manager,9.5,8.6,79.0,7.0,72.0,6693.0,Insomnia,132.0,85.0,24.5,Normal
+399,Male,64.0,Manager,6.1,5.5,65.0,8.0,67.0,8175.0,Sleep Apnea,149.0,97.0,25.9,Overweight
+454,Male,64.0,Software Developer,6.4,6.8,85.0,6.0,68.0,9952.0,Sleep Apnea,141.0,97.0,28.9,Overweight
+551,Female,35.0,Accountant,8.1,7.0,52.0,7.0,70.0,7890.0,Insomnia,135.0,83.0,29.7,Overweight
+401,Female,56.0,Doctor,7.7,6.8,66.0,8.0,66.0,6845.0,Sleep Apnea,136.0,87.0,22.3,Normal
+491,Female,42.0,Manager,6.5,7.3,83.0,5.0,63.0,10502.0,Sleep Apnea,127.0,81.0,19.9,Normal
+408,Male,42.0,Software Developer,7.0,6.7,49.0,7.0,65.0,5635.0,Sleep Apnea,131.0,84.0,23.4,Normal
+387,Male,47.0,Manager,6.2,4.6,31.0,9.0,77.0,3790.0,Sleep Apnea,137.0,87.0,24.9,Normal
+587,Female,24.0,Student,8.6,7.0,31.0,7.0,68.0,4824.0,Sleep Apnea,132.0,83.0,26.4,Overweight
+295,Female,53.0,Teacher,6.7,6.8,59.0,6.0,68.0,7209.0,Sleep Apnea,135.0,85.0,25.3,Overweight
+508,Male,61.0,Accountant,7.4,5.4,32.0,8.0,79.0,3273.0,Sleep Apnea,138.0,90.0,22.6,Normal
+468,Female,48.0,Nurse,9.0,8.2,37.0,5.0,69.0,5588.0,Sleep Apnea,132.0,85.0,22.9,Normal
+421,Female,20.0,Doctor,9.2,7.8,42.0,6.0,73.0,5275.0,Sleep Apnea,136.0,95.0,26.2,Overweight
+113,Female,52.0,Manager,7.5,5.9,58.0,9.0,65.0,6900.0,Sleep Apnea,141.0,89.0,27.6,Overweight
+180,Female,58.0,Software Developer,7.6,6.8,33.0,7.0,71.0,4293.0,Sleep Apnea,136.0,91.0,24.5,Normal
+427,Female,21.0,Software Developer,7.3,6.4,54.0,6.0,63.0,6232.0,Sleep Apnea,128.0,79.0,25.1,Normal
+599,Female,56.0,Teacher,5.6,5.0,77.0,8.0,70.0,7852.0,Sleep Apnea,136.0,87.0,23.8,Normal
+540,Male,43.0,Student,7.7,6.4,54.0,7.0,72.0,5961.0,Sleep Apnea,145.0,95.0,25.1,Normal
+374,Male,40.0,Manager,5.9,5.8,71.0,8.0,66.0,10157.0,Sleep Apnea,123.0,84.0,22.8,Normal
+315,Male,46.0,Student,6.1,6.7,66.0,6.0,68.0,7878.0,Insomnia,135.0,81.0,22.3,Normal
+152,Male,25.0,Teacher,7.7,7.8,40.0,6.0,68.0,5009.0,Sleep Apnea,124.0,77.0,17.9,Underweight
+498,Male,54.0,Student,7.4,7.1,30.0,7.0,71.0,3344.0,Sleep Apnea,132.0,85.0,27.3,Overweight
+234,Female,24.0,Software Developer,7.7,7.2,50.0,6.0,75.0,4227.0,Sleep Apnea,129.0,82.0,25.4,Overweight
+307,Male,37.0,Accountant,6.9,7.3,79.0,5.0,66.0,9997.0,Sleep Apnea,131.0,79.0,25.0,Overweight
+433,Female,53.0,Engineer,7.1,6.1,66.0,7.0,69.0,7238.0,Sleep Apnea,133.0,86.0,20.3,Normal
+165,Male,35.0,Software Developer,6.4,5.3,36.0,8.0,76.0,4132.0,Insomnia,134.0,86.0,29.6,Overweight
+318,Female,55.0,Engineer,5.5,6.3,84.0,6.0,71.0,10076.0,Insomnia,133.0,88.0,25.6,Overweight
+137,Female,53.0,Nurse,7.0,5.3,34.0,9.0,73.0,4654.0,Sleep Apnea,133.0,86.0,25.5,Overweight
+411,Male,30.0,Manager,7.4,6.4,56.0,7.0,68.0,8891.0,Sleep Apnea,131.0,86.0,24.4,Normal
+198,Male,40.0,Nurse,6.9,7.3,93.0,6.0,70.0,11230.0,Sleep Apnea,134.0,87.0,26.3,Overweight
+482,Female,65.0,Engineer,6.9,6.4,56.0,5.0,67.0,6009.0,Sleep Apnea,149.0,100.5,36.35,Obese
+259,Male,50.0,Doctor,8.9,8.1,38.0,6.0,63.0,5000.0,Sleep Apnea,123.0,82.0,20.8,Normal
+233,Male,39.0,Student,8.2,5.4,30.0,7.0,72.0,6746.0,Sleep Apnea,130.0,86.0,28.5,Overweight
+116,Female,56.0,Doctor,7.8,6.5,55.0,7.0,69.0,8059.0,Sleep Apnea,138.0,87.0,22.9,Normal
+121,Male,24.0,Engineer,6.7,5.0,64.0,7.0,74.0,7177.0,Sleep Apnea,131.0,81.0,25.1,Normal
+481,Male,62.0,Accountant,8.0,7.0,27.0,6.0,71.0,2824.0,Sleep Apnea,141.0,97.0,25.8,Overweight
+377,Female,22.0,Software Developer,8.1,8.3,80.0,5.0,71.0,9382.0,Sleep Apnea,127.0,80.0,17.5,Underweight
+385,Male,46.0,Nurse,6.1,6.7,81.0,7.0,65.0,9569.0,Insomnia,130.0,85.0,19.7,Normal
+225,Female,47.0,Doctor,7.9,7.4,35.0,5.0,65.0,5086.0,Sleep Apnea,129.0,83.0,28.7,Overweight
+574,Male,26.0,Teacher,7.4,6.6,89.0,7.0,72.0,9293.0,Sleep Apnea,131.0,84.0,26.5,Overweight
+463,Female,24.0,Student,4.9,3.7,51.0,9.0,76.0,7777.0,Sleep Apnea,142.0,89.0,24.0,Normal
+348,Female,24.0,Manager,5.5,5.2,82.0,8.0,69.0,8922.0,Sleep Apnea,131.0,85.0,25.2,Overweight
+128,Female,22.0,Engineer,7.4,7.0,63.0,5.0,73.0,7874.0,Sleep Apnea,122.0,78.0,20.6,Normal
+597,Female,52.0,Accountant,8.1,7.5,66.0,5.0,69.0,7445.0,Sleep Apnea,127.0,77.0,25.8,Overweight
+286,Female,53.0,Manager,6.4,5.4,40.0,8.0,79.0,4048.0,Sleep Apnea,139.0,90.0,27.0,Overweight
+559,Female,36.0,Software Developer,7.9,8.3,92.0,6.0,60.0,9359.0,Sleep Apnea,122.0,81.0,25.1,Normal
+44,Male,41.0,Teacher,7.4,7.6,56.0,7.0,71.0,2865.0,Sleep Apnea,126.0,81.0,22.8,Normal
+108,Female,45.0,Student,5.9,5.9,66.0,7.0,63.0,7764.0,Insomnia,133.0,89.0,19.5,Normal
+512,Female,29.0,Teacher,8.6,7.3,26.0,5.0,62.0,2480.0,Sleep Apnea,125.0,81.0,25.7,Overweight
+451,Female,42.0,Student,5.4,4.9,60.0,8.0,72.0,6418.0,Sleep Apnea,130.0,81.0,22.2,Normal
+134,Female,55.0,Manager,6.2,5.2,28.0,7.0,71.0,6746.0,Sleep Apnea,140.0,94.0,26.5,Overweight
+441,Female,51.0,Nurse,4.2,4.5,77.0,8.0,65.0,8612.0,Sleep Apnea,133.0,89.0,24.2,Normal
+502,Female,40.0,Student,8.1,8.0,88.0,6.0,74.0,10019.0,Sleep Apnea,126.0,84.0,18.9,Normal
+45,Male,54.0,Accountant,7.6,5.9,38.0,8.0,77.0,4327.0,Sleep Apnea,139.0,92.0,24.9,Normal
+170,Male,36.0,Nurse,7.0,7.0,92.0,5.0,64.0,9782.0,Sleep Apnea,130.0,87.0,23.6,Normal
+66,Male,51.0,Engineer,8.8,8.6,82.0,6.0,68.0,7620.0,Sleep Apnea,123.0,81.0,19.7,Normal
+284,Male,25.0,Engineer,8.1,8.1,81.0,6.0,72.0,9157.0,Sleep Apnea,120.0,83.0,25.2,Overweight
+243,Male,61.0,Accountant,8.6,8.1,62.0,5.0,70.0,6913.0,Sleep Apnea,137.0,87.0,27.0,Overweight
+187,Male,19.0,Software Developer,7.0,5.9,78.0,8.0,66.0,8512.0,Sleep Apnea,125.0,79.0,21.7,Normal
+327,Male,43.0,Doctor,9.1,6.6,27.0,7.0,75.0,2836.0,Sleep Apnea,132.0,90.0,27.2,Overweight
+160,Female,53.0,Doctor,7.0,7.2,62.0,7.0,72.0,8793.0,Sleep Apnea,131.0,84.0,19.3,Normal
+13,Female,55.0,Teacher,7.2,6.4,37.0,7.0,72.0,4085.0,Sleep Apnea,131.0,83.0,19.7,Normal
+36,Male,50.0,Doctor,8.7,7.9,33.0,6.0,78.0,3933.0,Sleep Apnea,132.0,86.0,25.3,Overweight
+29,Female,42.0,Student,6.3,4.9,34.0,7.0,84.0,4707.0,Sleep Apnea,128.0,82.0,24.8,Normal
+171,Male,49.0,Accountant,7.9,6.7,78.0,8.0,65.0,9551.0,Sleep Apnea,128.0,83.0,22.4,Normal
+143,Male,48.0,Engineer,5.6,5.0,70.0,8.0,72.0,6746.0,Sleep Apnea,127.0,90.0,21.2,Normal
+237,Female,56.0,Teacher,5.8,4.9,31.0,7.0,78.0,5415.0,Insomnia,142.0,90.0,23.9,Normal
+470,Female,18.0,Nurse,7.7,6.9,22.0,7.0,67.0,3733.0,Sleep Apnea,123.0,81.0,22.6,Normal
+504,Female,25.0,Student,7.9,8.1,90.0,3.0,70.0,9808.0,Sleep Apnea,129.0,92.0,28.3,Overweight
+222,Male,49.0,Accountant,6.7,6.2,95.0,7.0,64.0,10299.0,Sleep Apnea,132.0,86.0,26.8,Overweight
+550,Female,58.0,Nurse,8.1,7.4,39.0,7.0,74.0,5226.0,Sleep Apnea,139.0,85.0,25.1,Overweight
+96,Male,30.0,Software Developer,6.9,6.6,77.0,7.0,75.0,7381.0,Sleep Apnea,129.0,82.0,18.5,Normal
+52,Male,49.0,Teacher,4.9,3.9,73.0,8.0,68.0,7464.0,Sleep Apnea,143.0,96.0,33.1,Obese
+241,Male,31.0,Manager,8.4,7.1,33.0,8.0,73.0,3527.0,Sleep Apnea,121.0,74.0,18.5,Normal
+514,Female,32.0,Nurse,4.2,4.0,56.0,8.0,80.0,3206.0,Sleep Apnea,136.0,87.0,23.4,Normal
+352,Male,32.0,Manager,8.5,7.5,41.0,6.0,71.0,5198.0,Sleep Apnea,131.0,85.0,28.6,Overweight
+522,Male,22.0,Nurse,6.0,4.8,30.0,9.0,79.0,4510.0,Sleep Apnea,129.0,84.0,21.2,Normal
+179,Female,31.0,Software Developer,6.4,7.2,76.0,4.0,67.0,9128.0,Sleep Apnea,119.0,77.0,22.0,Normal
+461,Female,54.0,Software Developer,6.9,5.6,61.0,7.0,73.0,6890.0,Sleep Apnea,139.0,95.0,26.8,Overweight
+532,Male,50.0,Accountant,5.4,5.2,87.0,7.0,77.0,10345.0,Sleep Apnea,139.0,90.0,22.1,Normal
+42,Female,61.0,Manager,5.8,4.5,31.0,9.0,67.0,4406.0,Sleep Apnea,136.0,85.0,33.5,Obese
+560,Female,34.0,Software Developer,8.0,8.9,72.0,3.0,61.0,7431.0,Sleep Apnea,121.0,79.0,25.3,Overweight
+528,Male,48.0,Software Developer,9.0,6.8,78.0,7.0,68.0,8525.0,Sleep Apnea,145.0,91.0,26.6,Overweight
+207,Female,44.0,Doctor,6.0,5.6,78.0,7.0,73.0,9185.0,Insomnia,128.0,78.0,19.3,Normal
+393,Male,27.0,Teacher,8.1,7.8,70.0,5.0,66.0,8148.0,Sleep Apnea,127.0,85.0,27.3,Overweight
+283,Female,39.0,Doctor,7.2,5.5,60.0,7.0,65.0,6437.0,Sleep Apnea,125.0,80.0,20.8,Normal
+359,Male,64.0,Accountant,7.8,6.5,71.0,6.0,72.0,8106.0,Sleep Apnea,150.5,98.0,24.9,Normal
+398,Male,35.0,Nurse,6.9,4.1,27.0,9.0,77.0,3284.0,Sleep Apnea,133.0,86.0,32.0,Obese
+255,Female,31.0,Software Developer,6.2,4.6,32.0,8.0,79.0,5731.0,Sleep Apnea,135.0,86.0,28.9,Overweight
+218,Male,23.0,Teacher,6.6,5.0,20.0,8.0,72.0,3021.0,Sleep Apnea,132.0,80.0,18.0,Underweight
+5,Male,57.0,Nurse,7.8,5.2,46.0,10.0,75.0,6280.0,Sleep Apnea,150.5,100.5,31.9,Obese
+257,Female,29.0,Accountant,6.8,5.9,69.0,6.0,69.0,7140.0,Sleep Apnea,132.0,85.0,29.8,Overweight
+569,Female,65.0,Engineer,6.5,6.0,77.0,7.0,71.0,9465.0,Sleep Apnea,133.0,86.0,32.3,Obese
+539,Female,53.0,Engineer,7.3,6.9,51.0,6.0,65.0,5561.0,Sleep Apnea,138.0,92.0,30.2,Obese
+431,Male,41.0,Software Developer,5.7,5.4,44.0,7.0,74.0,5988.0,Insomnia,136.0,88.0,29.1,Overweight
+101,Female,42.0,Manager,8.0,6.9,56.0,6.0,69.0,6868.0,Sleep Apnea,134.0,88.0,25.6,Overweight
+227,Female,50.0,Nurse,6.3,6.7,88.0,7.0,65.0,11502.0,Sleep Apnea,135.0,90.0,24.9,Normal
+449,Female,50.0,Accountant,6.8,5.8,47.0,9.0,71.0,5184.0,Sleep Apnea,140.0,90.0,23.4,Normal
+553,Female,38.0,Nurse,6.8,6.2,77.0,7.0,69.0,10162.0,Sleep Apnea,135.0,85.0,30.8,Obese
+578,Female,27.0,Student,7.3,7.7,63.0,4.0,67.0,7207.0,Sleep Apnea,130.0,87.0,25.7,Overweight
+214,Male,31.0,Manager,6.8,5.0,83.0,8.0,73.0,10224.0,Sleep Apnea,129.0,76.0,29.9,Overweight
+360,Female,37.0,Manager,6.4,6.6,58.0,7.0,75.0,6183.0,Sleep Apnea,131.0,86.0,23.1,Normal
+172,Male,65.0,Doctor,7.7,6.6,50.0,7.0,77.0,5171.0,Sleep Apnea,135.0,85.0,26.3,Overweight
+99,Female,20.0,Software Developer,6.7,5.8,47.0,8.0,74.0,4595.0,Sleep Apnea,129.0,85.0,27.3,Overweight
+293,Female,43.0,Engineer,5.7,5.8,21.0,6.0,80.0,2339.0,Insomnia,129.0,84.0,23.6,Normal
+216,Male,58.0,Manager,7.1,5.9,36.0,7.0,68.0,3728.0,Sleep Apnea,140.0,91.0,27.7,Overweight
+62,Female,53.0,Accountant,7.1,7.1,81.0,7.0,73.0,10791.0,Sleep Apnea,131.0,85.0,23.3,Normal
+407,Male,58.0,Student,6.3,6.7,65.0,6.0,62.0,7894.0,Sleep Apnea,138.0,96.0,24.8,Normal
+503,Female,62.0,Nurse,5.3,5.4,71.0,7.0,61.0,9321.0,Insomnia,140.0,91.0,17.5,Underweight
+48,Female,43.0,Teacher,8.3,7.4,29.0,7.0,71.0,2422.0,Sleep Apnea,130.0,87.0,25.1,Overweight
+33,Male,38.0,Accountant,7.4,4.9,32.0,7.0,84.0,4075.0,Sleep Apnea,140.0,96.0,28.8,Overweight
+418,Male,41.0,Software Developer,7.3,6.9,45.0,5.0,78.0,5925.0,Sleep Apnea,125.0,83.0,24.9,Normal
+268,Male,58.0,Teacher,8.4,6.7,27.0,7.0,69.0,3714.0,Sleep Apnea,126.0,82.0,30.5,Obese
+328,Male,32.0,Student,9.2,8.3,67.0,6.0,67.0,7508.0,Sleep Apnea,125.0,82.0,19.6,Normal
+201,Male,18.0,Manager,8.6,6.8,20.0,7.0,76.0,2252.0,Sleep Apnea,129.0,85.0,25.7,Overweight
+135,Female,27.0,Software Developer,6.5,6.9,74.0,6.0,71.0,9338.0,Sleep Apnea,123.0,80.0,23.3,Normal
+28,Female,35.0,Accountant,8.2,7.5,60.0,6.0,70.0,5406.0,Sleep Apnea,124.0,81.0,28.3,Overweight
+530,Female,49.0,Engineer,6.8,5.5,67.0,8.0,71.0,6968.0,Sleep Apnea,136.0,89.0,25.6,Overweight
+231,Male,29.0,Teacher,8.1,7.8,78.0,6.0,73.0,7869.0,Sleep Apnea,133.0,86.0,29.7,Overweight
+490,Female,24.0,Engineer,6.4,5.3,87.0,8.0,76.0,8725.0,Sleep Apnea,133.0,86.0,28.5,Overweight
+379,Male,34.0,Engineer,6.5,5.1,45.0,8.0,77.0,3876.0,Sleep Apnea,137.0,87.0,29.7,Overweight
+289,Female,18.0,Engineer,7.0,4.8,29.0,10.0,81.0,3210.0,Sleep Apnea,131.0,83.0,22.1,Normal
+419,Male,19.0,Engineer,5.5,5.2,37.0,7.0,70.0,5674.0,Sleep Apnea,131.0,82.0,36.35,Obese
+392,Male,44.0,Doctor,6.5,5.9,68.0,7.0,67.0,8234.0,Sleep Apnea,133.0,86.0,22.5,Normal
+499,Female,19.0,Doctor,5.8,4.6,39.0,8.0,67.0,7658.0,Sleep Apnea,131.0,87.0,27.4,Overweight
+139,Male,53.0,Manager,7.7,6.5,25.0,7.0,78.0,6746.0,Sleep Apnea,132.0,91.0,26.0,Overweight
+63,Male,19.0,Teacher,7.0,5.9,56.0,9.0,69.0,4005.0,Sleep Apnea,133.0,86.0,24.2,Normal
+472,Female,28.0,Software Developer,6.8,6.3,92.0,6.0,64.0,10438.0,Sleep Apnea,131.0,88.0,21.5,Normal
+129,Female,41.0,Nurse,7.8,8.8,78.0,3.0,62.0,7924.0,Sleep Apnea,124.0,79.0,21.7,Normal
+590,Female,18.0,Manager,7.1,6.6,30.0,6.0,76.0,2134.0,Sleep Apnea,125.0,79.0,25.2,Overweight
+521,Male,18.0,Engineer,7.4,5.7,22.0,8.0,80.0,3563.0,Sleep Apnea,136.0,87.0,26.8,Overweight
+65,Male,46.0,Student,8.3,6.9,53.0,6.0,72.0,7874.0,Sleep Apnea,140.0,84.0,17.5,Underweight
+15,Female,50.0,Engineer,5.8,4.7,75.0,9.0,82.0,8246.0,Sleep Apnea,141.0,87.0,25.3,Overweight
+157,Male,53.0,Doctor,4.7,3.6,56.0,9.0,75.0,7744.0,Sleep Apnea,142.0,95.0,28.7,Overweight
+493,Female,58.0,Nurse,6.6,5.5,24.0,8.0,71.0,3593.0,Insomnia,135.0,89.0,25.1,Normal
+380,Male,45.0,Software Developer,5.0,5.2,80.0,7.0,63.0,9717.0,Insomnia,132.0,83.0,18.1,Underweight
+188,Male,50.0,Doctor,8.6,8.5,30.0,4.0,72.0,3659.0,Sleep Apnea,135.0,84.0,24.9,Normal
+217,Male,20.0,Nurse,7.1,7.0,71.0,6.0,62.0,8816.0,Sleep Apnea,129.0,86.0,26.0,Overweight
+53,Male,27.0,Engineer,6.7,4.4,31.0,9.0,80.0,3576.0,Sleep Apnea,135.0,83.0,24.6,Normal
+338,Male,25.0,Engineer,6.3,6.3,75.0,6.0,73.0,9076.0,Sleep Apnea,133.0,86.0,29.6,Overweight
+296,Female,47.0,Teacher,5.3,4.7,50.0,6.0,71.0,5042.0,Insomnia,132.0,84.0,20.8,Normal
+252,Male,56.0,Engineer,5.9,5.8,72.0,7.0,64.0,8033.0,Insomnia,133.0,86.0,21.3,Normal
+462,Male,51.0,Software Developer,7.8,6.4,60.0,7.0,73.0,8557.0,Sleep Apnea,140.0,94.0,25.4,Overweight
+456,Female,65.0,Student,5.3,5.0,76.0,8.0,71.0,7033.0,Sleep Apnea,140.0,91.0,29.1,Overweight
+270,Female,19.0,Engineer,7.0,6.8,55.0,7.0,69.0,7451.0,Sleep Apnea,129.0,83.0,29.5,Overweight
+202,Female,32.0,Student,6.9,6.2,52.0,7.0,68.0,6321.0,Sleep Apnea,136.0,90.0,23.5,Normal
+162,Female,44.0,Engineer,8.2,7.1,42.0,6.0,71.0,5126.0,Insomnia,137.0,91.0,30.2,Obese
+402,Female,53.0,Nurse,7.7,6.4,86.0,9.0,71.0,7730.0,Sleep Apnea,131.0,90.0,17.5,Underweight
+477,Female,52.0,Student,5.9,6.1,48.0,7.0,72.0,6746.0,Insomnia,132.0,86.0,22.3,Normal
+106,Female,45.0,Nurse,7.7,7.8,95.0,7.0,72.0,9810.0,Sleep Apnea,129.0,81.0,20.2,Normal
+390,Male,55.0,Engineer,7.0,5.7,46.0,7.0,70.0,6541.0,Sleep Apnea,133.0,91.0,28.0,Overweight
+2,Female,55.0,Teacher,6.9,6.9,36.0,6.0,78.0,5627.0,Insomnia,130.0,82.0,21.0,Normal
+564,Male,43.0,Software Developer,6.0,5.2,25.0,8.0,68.0,2359.0,Sleep Apnea,138.0,94.0,27.4,Overweight
+81,Female,52.0,Nurse,7.4,7.5,33.0,5.0,69.0,6678.0,Sleep Apnea,132.0,86.0,28.8,Overweight
+206,Male,55.0,Student,7.0,3.6,39.0,8.0,78.0,6950.0,Sleep Apnea,141.0,96.0,24.5,Normal
+35,Female,26.0,Nurse,6.8,7.7,83.0,6.0,66.0,9614.0,Sleep Apnea,133.0,82.0,23.4,Normal
+509,Male,63.0,Student,7.6,5.8,42.0,8.0,76.0,3484.0,Sleep Apnea,140.0,88.0,25.1,Normal
+428,Female,31.0,Software Developer,7.9,6.4,36.0,6.0,68.0,3912.0,Sleep Apnea,128.0,84.0,26.6,Overweight
+455,Female,21.0,Student,7.0,5.7,36.0,5.0,76.0,5378.0,Sleep Apnea,129.0,84.0,27.7,Overweight
+367,Male,46.0,Accountant,7.4,6.7,93.0,9.0,70.0,8863.0,Sleep Apnea,136.0,89.0,25.3,Overweight
+92,Female,56.0,Manager,7.4,6.6,48.0,7.0,70.0,6656.0,Sleep Apnea,123.0,78.0,19.0,Normal
+340,Female,42.0,Software Developer,6.0,4.8,53.0,7.0,85.0,6424.0,Insomnia,128.0,86.0,25.4,Overweight
+346,Male,23.0,Software Developer,6.2,5.8,76.0,7.0,67.0,8374.0,Sleep Apnea,132.0,88.0,24.4,Normal
+242,Female,49.0,Software Developer,7.9,7.7,34.0,7.0,75.0,3536.0,Sleep Apnea,130.0,89.0,18.3,Underweight
+14,Female,36.0,Manager,8.0,8.4,87.0,4.0,63.0,9503.0,Sleep Apnea,127.0,81.0,25.1,Normal
+316,Female,40.0,Accountant,7.7,7.8,84.0,6.0,76.0,10289.0,Sleep Apnea,126.0,84.0,21.1,Normal
+388,Female,33.0,Engineer,6.3,6.5,94.0,5.0,70.0,8672.0,Sleep Apnea,134.0,93.0,25.4,Overweight
+274,Female,23.0,Student,4.4,3.7,34.0,8.0,78.0,5027.0,Sleep Apnea,127.0,79.0,18.3,Underweight
+167,Male,47.0,Doctor,6.4,6.5,76.0,6.0,71.0,8907.0,Sleep Apnea,134.0,88.0,21.4,Normal
+485,Male,27.0,Doctor,5.6,3.7,24.0,10.0,77.0,4358.0,Sleep Apnea,129.0,88.0,21.5,Normal
+592,Female,31.0,Accountant,7.4,7.5,72.0,7.0,69.0,8518.0,Sleep Apnea,121.0,81.0,17.5,Underweight
+505,Male,32.0,Accountant,7.4,7.4,82.0,6.0,72.0,9505.0,Sleep Apnea,138.0,94.0,22.0,Normal
+244,Female,19.0,Teacher,6.7,5.1,51.0,9.0,78.0,6789.0,Sleep Apnea,128.0,86.0,21.8,Normal
+567,Male,19.0,Software Developer,7.3,6.7,35.0,5.0,70.0,5307.0,Sleep Apnea,123.0,79.0,26.9,Overweight
+563,Male,58.0,Engineer,6.7,6.6,86.0,7.0,64.0,9619.0,Sleep Apnea,140.0,92.0,21.8,Normal
+190,Male,18.0,Accountant,7.5,6.8,71.0,7.0,67.0,8295.0,Sleep Apnea,128.0,88.0,29.9,Overweight
+476,Female,25.0,Accountant,6.4,5.7,68.0,8.0,80.0,7508.0,Sleep Apnea,128.0,85.0,28.8,Overweight
+511,Female,48.0,Doctor,7.3,8.2,30.0,4.0,73.0,2031.0,Sleep Apnea,133.0,84.0,17.5,Underweight
+59,Female,21.0,Software Developer,6.8,6.6,64.0,8.0,68.0,6887.0,Sleep Apnea,127.0,84.0,22.7,Normal
+475,Female,40.0,Nurse,7.5,6.0,28.0,7.0,82.0,3927.0,Sleep Apnea,125.0,86.0,24.4,Normal
+561,Female,45.0,Teacher,7.7,6.0,69.0,7.0,77.0,8563.0,Sleep Apnea,132.0,89.0,32.0,Obese
+253,Male,64.0,Engineer,7.5,6.3,30.0,6.0,78.0,4887.0,Sleep Apnea,136.0,86.0,23.1,Normal
+22,Male,40.0,Software Developer,5.1,3.5,31.0,10.0,77.0,2697.0,Sleep Apnea,126.0,81.0,19.7,Normal
+314,Male,65.0,Doctor,7.9,8.1,89.0,3.0,61.0,8058.0,Sleep Apnea,138.0,93.0,28.8,Overweight
+460,Male,32.0,Doctor,5.3,4.9,36.0,7.0,85.0,4628.0,Insomnia,123.0,80.0,29.4,Overweight
+161,Female,26.0,Engineer,7.0,7.5,66.0,5.0,71.0,8084.0,Sleep Apnea,122.0,75.0,29.9,Overweight
+277,Male,43.0,Teacher,7.0,5.6,38.0,8.0,70.0,4730.0,Sleep Apnea,123.0,80.0,21.7,Normal
+192,Female,39.0,Software Developer,7.0,6.8,81.0,7.0,81.0,7005.0,Sleep Apnea,133.0,81.0,25.5,Overweight
+386,Male,49.0,Doctor,7.3,6.8,89.0,6.0,68.0,10007.0,Sleep Apnea,139.0,91.0,32.0,Obese
+414,Male,33.0,Nurse,4.6,3.8,42.0,9.0,70.0,5608.0,Sleep Apnea,135.0,89.0,17.9,Underweight
+492,Female,39.0,Accountant,6.7,6.5,81.0,7.0,70.0,8840.0,Sleep Apnea,137.0,89.0,27.2,Overweight
+344,Female,40.0,Software Developer,6.5,5.6,60.0,6.0,65.0,7172.0,Sleep Apnea,131.0,89.0,24.1,Normal
+309,Male,35.0,Manager,6.2,5.7,52.0,7.0,70.0,6576.0,Sleep Apnea,129.0,93.0,24.0,Normal
+131,Female,52.0,Teacher,7.1,6.8,68.0,6.0,64.0,6746.0,Sleep Apnea,136.0,91.0,24.8,Normal
+100,Male,22.0,Engineer,6.2,5.6,57.0,8.0,71.0,5982.0,Sleep Apnea,122.0,84.0,21.5,Normal
+373,Male,40.0,Nurse,8.4,6.7,42.0,7.0,75.0,4978.0,Sleep Apnea,137.0,85.0,27.1,Overweight
+88,Male,46.0,Student,8.5,7.0,53.0,6.0,66.0,6722.0,Sleep Apnea,146.0,91.0,25.1,Normal
+459,Female,38.0,Manager,7.3,7.0,42.0,6.0,67.0,4261.0,Sleep Apnea,131.0,86.0,25.1,Normal
+331,Female,43.0,Engineer,8.6,7.5,65.0,7.0,73.0,8233.0,Insomnia,143.0,87.0,24.1,Normal
+215,Female,55.0,Software Developer,7.5,6.9,83.0,7.0,71.0,10320.0,Sleep Apnea,139.0,87.0,22.2,Normal
+467,Male,62.0,Manager,7.5,8.2,80.0,5.0,73.0,9682.0,Sleep Apnea,133.0,87.0,18.5,Normal
+122,Female,62.0,Doctor,6.5,6.4,56.0,6.0,65.0,6616.0,Sleep Apnea,147.0,98.0,26.1,Overweight
+21,Female,38.0,Nurse,4.2,3.8,80.0,9.0,71.0,8247.0,Sleep Apnea,136.0,90.0,18.7,Normal
+72,Male,47.0,Engineer,8.0,7.3,33.0,7.0,74.0,3450.0,Sleep Apnea,127.0,82.0,17.5,Underweight
+107,Female,18.0,Doctor,5.9,4.8,55.0,7.0,72.0,6035.0,Insomnia,125.0,77.0,26.0,Overweight
+271,Male,39.0,Accountant,6.9,5.5,56.0,8.0,77.0,5041.0,Sleep Apnea,118.0,76.0,25.1,Normal
+436,Male,53.0,Software Developer,7.8,5.8,56.0,6.0,74.0,3246.0,Sleep Apnea,133.0,90.0,26.3,Overweight
+103,Female,26.0,Nurse,6.7,4.3,21.0,9.0,78.0,4385.0,Sleep Apnea,137.0,91.0,23.8,Normal
